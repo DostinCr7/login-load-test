@@ -1,0 +1,22 @@
+CONCLUSIONES DE LA PRUEBA
+
+Durante la ejecución de la prueba de carga al servicio de login de FakeStoreAPI se simularon múltiples usuarios virtuales realizando solicitudes concurrentes al endpoint /auth/login.
+
+El escenario se configuró con 20 usuarios virtuales ejecutándose durante 30 segundos, generando aproximadamente entre 20 y 30 transacciones por segundo (TPS), cumpliendo con el requisito mínimo solicitado en el ejercicio.
+
+Hallazgos:
+
+1. El tiempo de respuesta promedio del servicio se mantuvo por debajo del límite establecido de 1.5 segundos.
+2. La mayoría de las solicitudes fueron procesadas correctamente con código HTTP 200.
+3. La tasa de error se mantuvo por debajo del 3% permitido.
+4. La API respondió de forma estable durante toda la prueba sin caídas ni tiempos de respuesta excesivos.
+
+Conclusiones:
+
+El servicio de login demostró ser capaz de soportar la carga configurada de usuarios concurrentes manteniendo tiempos de respuesta aceptables y una baja tasa de errores.
+
+Recomendaciones:
+
+- Realizar pruebas con mayor número de usuarios virtuales para evaluar el comportamiento del sistema bajo cargas más altas.
+- Implementar monitoreo del servidor (CPU, memoria, red) durante las pruebas para identificar posibles cuellos de botella.
+- Ejecutar pruebas de larga duración para validar estabilidad del sistema en periodos prolongados.
